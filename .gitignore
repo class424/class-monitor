@@ -5,3 +5,5 @@ __pycache__/
 .venv/
 vpn/
 mc_monitor.db-journal
+
+mc_monitor.db
